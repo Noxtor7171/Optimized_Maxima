@@ -68,3 +68,16 @@ Somitimes bugs can be features, but in most cases, they only bothered, so I adde
 </details>
 
 I won't support 1.20.2 and 1.20.4. Because they have some problems with Quilt, Forge and NeoForge and devs less update mods for them. Please, use 1.20.1 or 1.20.6+. It's hard for me to update so many versions (understand me).
+
+## 26.3 builds (0.0.71.0)
+
+| Branch / tag | Variant |
+|---|---|
+| `main` | Fabric |
+| `26.3_0.0.71.0_DH_fabric` | Fabric + Distant Horizons |
+| `26.3_0.0.71.0_DH_neoforge` | NeoForge + Distant Horizons |
+| `26.3_0.0.71.0_neoforge` | NeoForge |
+
+Each branch contains the `.mrpack` and its changelog. Releases carry the same
+`.mrpack`; install it with Modrinth App. Horizon / Chunklock compatibility fixes
+live in the included datapack, not here.
