@@ -1,7 +1,67 @@
+#
+### 📻Noticed board ###
+26.3_0.0.71.0 (with Distant Horizons and on NeoForge version is present too, Voxy version will release very soon). Have fun).
+
+P.S: 1.20.1_0.0.60.0 (for fabric and forge, except neoforge and quilt cuz they have conflicts in the latest updates of mods) is available.
+
+P.P.S: I've got power problems, so the update might take a little longer.
+
+P.P.P.S: Add "-XX:+UseZGC" for 23-25+ Java. ZGC Garbage collector has better performance than G1 from older Java version. 
+#
+- If you use MultiMC based launcher, I recommend install Java 22 by Oracle, Zulu, OpenJDK etc.  or Java 23+ (for example latest 25) by GraalVM and enable in settings "Skip compatibility checks". C2ME support this Java version and your fps may more stable.
+- Btw, I run a [Ko-fi](https://ko-fi.com/noxtor7171) page where I sometimes post things like my shader config or beautiful screenshots.
+- If you have stutters, freezers even without jumping of frame rate, try: Settings/General/Fullscreen: ON.
+#
+
+<details>
+<summary>📌About updates</summary>
+
+Every two-four weeks, I'm updating modpack. Why not every week? Cause in this time I can be testing and checking bugs, issues and updating more mods than after one week only. Also, I work on my another modpacks, so I need time for some recreation.
+
+</details>
+
+<details>
+<summary>📒About topicality</summary>
+  
+If you want to have always fresh fixes, edits of configs, should: 
+
+1) Backup your "config" folder.
+   
+2) Remove "config" folder in ".minecraft" before update modpack.
+   
+3) Update modpack in newer version.
+
+If you have problems after remove this folder, just return this folder.
+
+</details>
+
+<details>
+<summary>🎱About versions</summary>
+
+I'm marking each version with unique numbers, letters, and tags. Here’s how I'm doing it. For example version 1.21.1_0.0.43.0_fabric_DH:
+
+1.21.1 — Minecraft version 
+
+0.0.43.0 — modpack version (last number is fix, hotfix or version with minor update)
+
+fabric — loader
+
+DH — version with Distant Horizons included.
+
+</details>
+
+<details>
+<summary>🚨 Warning</summary>
+  
+Always make backup your saves. It's important!!!
+
+</details>
+
+#
 This pack made for optimization vanilla and fix bugs. Based on Vanilla Extension, but without decorations and edited some settings for better performance. I want to port this modpack to Quilt, Forge and Neoforge in future too.
 If you want more feature and experience that you can install my main project [Vanilla Extension](https://modrinth.com/modpack/vanilla-extension) or my young project [[JWN] Just what is needed](https://modrinth.com/modpack/jwn) for just player who like more vanilla without decorations.)))
 
- **📈Performance**
+ # **📈Performance** #
 
 Since this pack have aims to optimization vanilla that I tried to pay special attention to performance, so I chose all the mods that seemed to me the best for this.
  
@@ -54,7 +114,7 @@ Since this pack have aims to optimization vanilla that I tried to pay special at
   
 </details>
  
-  **⚙️Bugofix**
+   # **⚙️Bugofix** #
 
 Somitimes bugs can be features, but in most cases, they only bothered, so I added mods to the modpack that fix most of them.
 <details>
@@ -67,7 +127,7 @@ Somitimes bugs can be features, but in most cases, they only bothered, so I adde
 
 </details>
 
-I won't support 1.20.2 and 1.20.4. Because they have some problems with Quilt, Forge and NeoForge and devs less update mods for them. Please, use 1.20.1 or 1.20.6+. It's hard for me to update so many versions (understand me).
+Also, I won't support 1.20.2, 1.20.4, 1.20.6, 1.21, 1.21.1, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9 and 1.21.10. Because they have some problems with Quilt, Forge and NeoForge and devs less update mods for them. 1.20.6 has some problems with performance. Please, use 1.20.1 or 1.21.11+. Furthermore, It's hard for me to update so many versions (understand me).
 
 ## 26.3 builds (0.0.71.0)
 
