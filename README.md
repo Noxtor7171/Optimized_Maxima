@@ -1,6 +1,6 @@
 #
 ### 📻Noticed board ###
-26.4_0.0.72.0 is present (Distant Horizons, Voxy, NeoForge versions will release very soon). Have fun).
+26.4_0.0.72.0 is present (all versions available). Have fun).
 
 P.S: 1.20.1_0.0.60.0 (for fabric and forge, except neoforge and quilt cuz they have conflicts in the latest updates of mods) is available.
 
